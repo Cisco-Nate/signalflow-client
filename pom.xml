@@ -33,5 +33,6 @@
 
   <modules>
     <module>signalflow-client</module>
+    <module>customer-runner</module>
   </modules>
 </project>
